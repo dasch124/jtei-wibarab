@@ -1,0 +1,27 @@
+<wib:featureValueObservation xml:id="ft_q_fv_0071" status="done" resp="dmp:AID" xmlns:wib="http://wibarab.acdh.oeaw.ac.at"> 
+    <name type="featureValue" ref="#q_g"/> 
+    <bibl corresp="src:LEB_2022_AID" type="fieldwork"/> 
+    <placeName ref="geo:el_karantina"/> 
+    <lang corresp="..\profiles\vicav_profile_LBN-MSX.xml"/> 
+    <personGrp role="tribe" corresp="pgr:arab_maslax"/> 
+    <personGrp role="ageGroup" corresp="pgr:middle"/> 
+    <personGrp role="ageGroup" corresp="pgr:old"/> 
+     
+    <cit xml:id="ft_q_fv_0071.ct_0214" type="example"> 
+        <quote>grayyib</quote> 
+        <cit type="translation"> 
+            <quote>near</quote> 
+        </cit> 
+    </cit> 
+     
+    <cit xml:id="ft_q_fv_0071.ct_0171" type="example"> 
+        <quote>miglāy</quote> 
+        <cit type="translation"> 
+            <quote>frying pan</quote> 
+        </cit> 
+    </cit> 
+     
+    <note type="general">q &gt; g seems to be used consistently by the old generations of the speakers.</note> 
+    <note type="constraintNote">Young speakers do not seem to use this reflex and prefer …</note> 
+     
+</wib:featureValueObservation> 

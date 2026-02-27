@@ -1,0 +1,9 @@
+            <fs type="occurence" source="#younes2014">
+               <f name="wordform"><string xml:lang="ar">nǝlga</string></f>
+               <f name="trans"><string xml:lang="en">we find</string></f>
+               <f name="msd" fval="#v_pres_pl_p1"/>
+               <f name="pageNumber"><string>IV</string></f>
+               <f name="q_type" fval="#q_g"></f>
+               <f name="variety" fval="#abu_ciid"></f>
+            </fs>
+

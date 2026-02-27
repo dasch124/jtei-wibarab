@@ -1,0 +1,9 @@
+
+         
+            <fs type="featureRealisationAssertion" source="#younes2014">
+               <f name="dialect" fVal="dialects:Basra"/>
+               <f name="realisationType" fVal="#q_g"/>
+               <f name="example" fVal="#ex_2929"/>
+               <f name="attestedPlace" fVal="geo:888"/>
+               </fs>
+               

@@ -1,0 +1,23 @@
+            <fs type="dialect">
+               <f name="Country">
+                  <string>Lebanon</string>
+               </f>
+               <f name="DialectCode">
+                  <string>LEBABI</string>
+               </f>
+               <f name="NameofVariety">
+                  <string>Abu ʿĪd (Bekaa Valley) </string>
+               </f>
+               <f name="Source">
+                  <string>Thesis Younes unpublished</string>
+               </f>
+               <f name="Personincharge">
+                  <string>Ana</string>
+               </f>
+               <f name="TypeofCommunity">
+                  <string>Tribe</string>
+               </f>
+               <f name="TypeofLocus">
+                  <string>Specific Location</string>
+               </f>
+            </fs>
