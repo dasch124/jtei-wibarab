@@ -1,0 +1,16 @@
+<event type="personal_communication" subtype="academic" from-iso="2022-12-01" to-iso="2023-03-01" xml:id="PC_MW"> 
+                <head>Exchange with Manfred Woidich</head> 
+                <desc> 
+                   <listPerson type="participants"> 
+                      <person> 
+                         <persName>Stephan Procházka</persName> 
+                      </person> 
+                      <person xml:id="MW" role="academic"> 
+                         <persName>Manfred Woidich</persName> 
+                         <langKnowledge> 
+                            <langKnown tag="dialect-id" corresp="profiles/vicav_profile_EGY-"/> 
+                         </langKnowledge> 
+                      </person> 
+                   </listPerson> 
+                </desc> 
+             </event> 

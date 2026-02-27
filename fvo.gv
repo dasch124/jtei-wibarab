@@ -1,14 +1,17 @@
 strict digraph { 
-    fvo [label="Feature Realization", shape="record"]
+    fvo [label="feature realisation", shape="record"]
     f [label="Feature"]
+//    fv [label="type of realization"]
     speakers [label="Speakers"]
     source [label="Source"]
     place [label="Place"]
-    type[label="Type", color="red"]
 
-    fvo -> f [label="exhibits"]
-    fvo -> place [label="documented\nat"]
+    fvo -> place [label="at"]
     fvo -> speakers [label="by"]
+    fvo -> date [label="at"]
+
     source -> fvo [label="documents"]
-    fvo -> type [label="is a", color="red"]
+    
+  //  fvo -> fv [label="is a"]
+    fvo -> f [label="exhibits"]
 } 

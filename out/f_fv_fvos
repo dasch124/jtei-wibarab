@@ -1,0 +1,13 @@
+strict digraph { 
+    fvo1 [label="{Feature Realisation|Source\nPlace\nDate\nSpeakers}", shape="record"]
+    fvo2 [label="{Feature Realisation|Source\nPlace\nDate\nSpeakers}", shape="record"]
+    fvo3 [label="{Feature Realisation|Source\nPlace\nDate\nSpeakers}", shape="record"]
+    f [label="Feature"]
+    fv1 [label="Realization Type 1"]
+    fv2 [label="Realization Type 2"]
+
+    f -> fvo1,fvo2,fvo3
+    fvo1, fvo3 -> fv1
+    fvo2 -> fv2
+   
+} 

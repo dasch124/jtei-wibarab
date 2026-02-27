@@ -1,0 +1,89 @@
+<svg width="532pt" height="223pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0.00 0.00 532.11 222.60">
+<g id="graph0" class="graph" transform="translate(0.012752524724774617,212.31356726028523) scale(0.9142026699595641)">
+<polygon fill="white" stroke="none" points="-4,4 -4,-218.6 528.11,-218.6 528.11,4 -4,4"/>
+<!-- fvo -->
+<g id="node1" class="node">
+<title>fvo</title>
+<polygon fill="none" stroke="black" points="265.66,-89.3 265.66,-125.3 382.33,-125.3 382.33,-89.3 265.66,-89.3"/>
+<text text-anchor="middle" x="323.99" y="-103.1" font-family="Times,serif" font-size="14.00">feature realisation</text>
+</g>
+<!-- f -->
+<g id="node2" class="node">
+<title>f</title>
+<ellipse fill="none" stroke="rgb(0, 0, 0)" cx="39.99" cy="-18" rx="39.99" ry="18"/>
+<text text-anchor="middle" x="39.99" y="-13.8" font-family="Times,serif" font-size="14.00">Feature</text>
+</g>
+<!-- fvo&#45;&gt;f -->
+<g id="edge6" class="edge">
+<title>fvo-&gt;f</title>
+<path fill="none" stroke="rgb(0, 0, 0)" d="M265.33,-91.62C241.99,-85.54 214.96,-78.18 190.66,-70.8 144.97,-56.91 134.15,-51.56 88.99,-36 86.64,-35.19 84.23,-34.36 81.79,-33.51"/>
+<polygon fill="black" stroke="black" points="83.12,-30.27 72.52,-30.31 80.83,-36.88 83.12,-30.27"/>
+<text text-anchor="middle" x="212.83" y="-58.2" font-family="Times,serif" font-size="14.00">exhibits</text>
+</g>
+<!-- speakers -->
+<g id="node3" class="node">
+<title>fv</title>
+<ellipse fill="none" stroke="rgb(0, 0, 0)" cx="178.99" cy="-18" rx="81.29" ry="18"/>
+<text text-anchor="middle" x="178.99" y="-13.8" font-family="Times,serif" font-size="14.00">type of realization</text>
+</g>
+<!-- fvo&#45;&gt;speakers -->
+<g id="edge5" class="edge">
+<title>fvo-&gt;fv</title>
+<path fill="none" stroke="rgb(0, 0, 0)" d="M295,-88.84C272.19,-75.11 240.27,-55.89 215.68,-41.09"/>
+<polygon fill="black" stroke="black" points="217.65,-38.19 207.28,-36.03 214.04,-44.18 217.65,-38.19"/>
+<text text-anchor="middle" x="274.01" y="-58.2" font-family="Times,serif" font-size="14.00">is a</text>
+</g>
+<!-- place -->
+<g id="node4" class="node">
+<title>speakers</title>
+<ellipse fill="none" stroke="black" cx="323.99" cy="-18" rx="45.9" ry="18"/>
+<text text-anchor="middle" x="323.99" y="-13.8" font-family="Times,serif" font-size="14.00">Speakers</text>
+</g>
+<!-- source&#45;&gt;fvo -->
+<g id="edge2" class="edge">
+<title>fvo-&gt;speakers</title>
+<path fill="none" stroke="black" d="M323.99,-89.05C323.99,-77.21 323.99,-61.23 323.99,-47.52"/>
+<polygon fill="black" stroke="black" points="327.49,-47.73 323.99,-37.73 320.49,-47.73 327.49,-47.73"/>
+<text text-anchor="middle" x="330.99" y="-58.2" font-family="Times,serif" font-size="14.00">by</text>
+</g>
+<!-- source&#45;&gt;fvo -->
+<g id="node6" class="node">
+<title>place</title>
+<ellipse fill="none" stroke="black" cx="419.99" cy="-18" rx="31.95" ry="18"/>
+<text text-anchor="middle" x="419.99" y="-13.8" font-family="Times,serif" font-size="14.00">Place</text>
+</g>
+<!-- source&#45;&gt;fvo -->
+<g id="edge1" class="edge">
+<title>fvo-&gt;place</title>
+<path fill="none" stroke="black" d="M342.96,-89.05C357.9,-75.47 378.85,-56.42 395.13,-41.61"/>
+<polygon fill="black" stroke="black" points="397.46,-44.22 402.5,-34.9 392.75,-39.04 397.46,-44.22"/>
+<text text-anchor="middle" x="385.64" y="-58.2" font-family="Times,serif" font-size="14.00">at</text>
+</g>
+<!-- source&#45;&gt;fvo -->
+<g id="node7" class="node">
+<title>date</title>
+<ellipse fill="none" stroke="black" cx="496.99" cy="-18" rx="27.12" ry="18"/>
+<text text-anchor="middle" x="496.99" y="-13.8" font-family="Times,serif" font-size="14.00">date</text>
+</g>
+<!-- source&#45;&gt;fvo -->
+<g id="edge3" class="edge">
+<title>fvo-&gt;date</title>
+<path fill="none" stroke="black" d="M359.04,-88.83C370.51,-83.1 383.3,-76.69 394.99,-70.8 418.75,-58.83 445.56,-45.21 465.74,-34.94"/>
+<polygon fill="black" stroke="black" points="467.24,-38.1 474.57,-30.44 464.07,-31.86 467.24,-38.1"/>
+<text text-anchor="middle" x="430.92" y="-58.2" font-family="Times,serif" font-size="14.00">at</text>
+</g>
+<!-- source -->
+<g id="node5" class="node">
+<title>source</title>
+<ellipse fill="none" stroke="black" cx="323.99" cy="-196.6" rx="37.85" ry="18"/>
+<text text-anchor="middle" x="323.99" y="-192.4" font-family="Times,serif" font-size="14.00">Source</text>
+</g>
+<!-- source&#45;&gt;fvo -->
+<g id="edge4" class="edge">
+<title>source-&gt;fvo</title>
+<path fill="none" stroke="black" d="M323.99,-178.35C323.99,-166.51 323.99,-150.53 323.99,-136.82"/>
+<polygon fill="black" stroke="black" points="327.49,-137.03 323.99,-127.03 320.49,-137.03 327.49,-137.03"/>
+<text text-anchor="middle" x="354.32" y="-148" font-family="Times,serif" font-size="14.00">documents</text>
+</g>
+</g>
+</svg>
